@@ -1,6 +1,6 @@
 <div align="center">
 
-# 朱一豪 · Sherry
+# Sherry
 
 软件工程 · 大三在读　|　Java 后端　|　偶尔写点前端
 
