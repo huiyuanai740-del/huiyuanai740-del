@@ -9,6 +9,8 @@
 [![Email](https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-3315892261%40qq.com-6b7280?style=flat-square&logo=tencentqq&logoColor=white)](mailto:3315892261@qq.com)
 ![visitors](https://komarev.com/ghpvc/?username=huiyuanai740-del&label=visitors&color=6366f1&style=flat-square)
 
+<img width="190" src="./assets/haibara.png" alt="haibara" />
+
 </div>
 
 ---
